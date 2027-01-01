@@ -1,136 +1,136 @@
-<!-- Sarthak Dingar | Profile landing page -->
+<!-- Sarthak Dingar | Interactive-style GitHub profile -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sarthakdingar5112/sarthakdingar5112/main/assets/profile-hero.svg" width="100%" alt="Sarthak Dingar — AI engineering, backend systems and software development"/>
+<img src="https://raw.githubusercontent.com/sarthakdingar5112/sarthakdingar5112/main/assets/profile-hero.svg" width="100%" alt="Sarthak Dingar — AI applications, backend engineering and full-stack development"/>
 
 <br/>
 
-<a href="https://sarthakdingar5112.github.io/Portfolio/"><img src="https://img.shields.io/badge/ENTER%20INTERACTIVE%203D%20PORTFOLIO-8B5CF6?style=for-the-badge&logo=three.js&logoColor=white" alt="Interactive portfolio"/></a>
-<a href="https://leetcode.com/u/SarthakCoderX/"><img src="https://img.shields.io/badge/DSA%20%26%20PROBLEM%20SOLVING-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://www.linkedin.com/in/sarthak-dingar-4100472b4"><img src="https://img.shields.io/badge/LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://sarthakdingar5112.github.io/Portfolio/"><img src="https://img.shields.io/badge/OPEN%20MY%203D%20PORTFOLIO-1D2922?style=for-the-badge&logo=three.js&logoColor=D9FF70" alt="Open 3D portfolio"/></a>
+<a href="https://github.com/sarthakdingar5112?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-1D2922?style=for-the-badge&logo=github&logoColor=D9FF70" alt="Explore repositories"/></a>
+<a href="https://www.linkedin.com/in/sarthak-dingar-4100472b4"><img src="https://img.shields.io/badge/CONTACT-1D2922?style=for-the-badge&logo=linkedin&logoColor=D9FF70" alt="LinkedIn"/></a>
 
 </div>
 
 ---
 
-## 01 / Profile
+<div align="center">
 
-**AI & Data Science engineering student · Pune, India · Class of 2027**
+[ABOUT](#about)　·　[PROJECTS](#projects)　·　[TECH](#technology)　·　[EXPERIENCE](#experience)　·　[CONTACT](#contact)
 
-I build software at the intersection of **intelligent applications and reliable engineering**. My work spans machine learning, document retrieval, backend APIs, and interactive full-stack experiences.
+</div>
 
-Currently focused on strengthening my foundations in AI/ML, LLM application development, Java and data structures.
+## About
+
+I'm **Sarthak Dingar**, an Artificial Intelligence and Data Science engineering student graduating in 2027, based in Pune, India.
+
+I like building useful software and understanding how it works end to end — from data preparation and model evaluation to APIs, interfaces and deployment.
+
+**Current interests:** applied machine learning · LLM applications · retrieval systems · backend development · full-stack engineering
 
 ---
 
-## 02 / Selected work
+## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<sub>SELECT A PROJECT TO EXPAND ITS DETAILS</sub>
 
-<a href="https://github.com/sarthakdingar5112/ReconAI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakdingar5112&repo=ReconAI&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&icon_color=67E8F9" width="100%" alt="ReconAI repository card"/>
-</a>
+<details>
+<summary><b>01 — RECONAI / AI RECONCILIATION MATCHER</b>　·　Python / Streamlit</summary>
 
-**AI Reconciliation Matcher**
+<br/>
 
-A deterministic-first transaction and settlement reconciliation tool. Matching rules decide; AI helps explain unresolved exceptions for human review.
+A deterministic-first transaction-to-settlement reconciliation tool. Matching rules make the decision; AI assists with explanations for unresolved exceptions.
 
-**Python · Streamlit · Pandas · AI integration**
+**What it does**
+- Matches records using exact, tolerance and unique-candidate fuzzy logic.
+- Separates unmatched and ambiguous cases for review rather than forcing a match.
+- Provides exception explanations and suggested next actions.
+- Includes a Streamlit interface and synthetic test data.
 
-- Exact, tolerance and unique-candidate fuzzy matching.
-- Ambiguous cases are escalated instead of guessed.
-- Exception explanations and next-action suggestions.
+**Explore:** <a href="https://github.com/sarthakdingar5112/ReconAI">Source repository ↗</a>
 
-<a href="https://github.com/sarthakdingar5112/ReconAI">Explore source ↗</a>
+</details>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>02 — FRACTALSCAN / CHEST X-RAY RESEARCH</b>　·　PyTorch / FastAPI / React</summary>
 
-<a href="https://github.com/sarthakdingar5112/AI-chest-x-ray-Detection-By-using-Fractal-Dimension">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakdingar5112&repo=AI-chest-x-ray-Detection-By-using-Fractal-Dimension&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&icon_color=67E8F9" width="100%" alt="FractalScan repository card"/>
-</a>
-
-**FractalScan — X-ray Research**
+<br/>
 
 A research application combining CNN-based multi-label prediction with fractal texture analysis for chest X-ray images.
 
-**PyTorch · FastAPI · React · TypeScript**
-
-- Fractal dimension, lacunarity and multifractal spectrum.
+**Technical areas**
+- Fractal dimension, lacunarity and multifractal analysis.
 - Local fractal-dimension heatmap.
-- React interface and FastAPI backend.
+- FastAPI backend and React + TypeScript interface.
+- CNN-based prediction pipeline.
 
 **Recognition:** Best Research Paper Award.
 
-<a href="https://github.com/sarthakdingar5112/AI-chest-x-ray-Detection-By-using-Fractal-Dimension">Explore source ↗</a>
+**Explore:** <a href="https://github.com/sarthakdingar5112/AI-chest-x-ray-Detection-By-using-Fractal-Dimension">Source repository ↗</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-<a href="https://github.com/sarthakdingar5112/Portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakdingar5112&repo=Portfolio&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&icon_color=67E8F9" width="100%" alt="3D portfolio repository card"/>
-</a>
+<details>
+<summary><b>03 — INTERACTIVE 3D PORTFOLIO</b>　·　React / TypeScript / Three.js</summary>
 
-**Interactive 3D Portfolio**
+<br/>
 
-A 3D project-exploration experience with a selectable scene, category filters and project details.
+A 3D portfolio experience for exploring projects through an interactive scene, category filters and project details.
 
-**React · TypeScript · Three.js · Vite**
+**Explore:** <a href="https://sarthakdingar5112.github.io/Portfolio/">Launch website ↗</a> · <a href="https://github.com/sarthakdingar5112/Portfolio">Source repository ↗</a>
 
-<a href="https://sarthakdingar5112.github.io/Portfolio/">Launch live experience ↗</a> · <a href="https://github.com/sarthakdingar5112/Portfolio">Source code ↗</a>
+</details>
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary><b>04 — RAG KNOWLEDGE ASSISTANT</b>　·　Python / FastAPI</summary>
 
-**More engineering work**
+<br/>
 
-Other projects include:
+A document question-answering application with document ingestion, text chunking, TF-IDF retrieval, similarity ranking and source-grounded responses.
 
-- **RAG Knowledge Assistant** — document ingestion, TF-IDF retrieval, source-grounded responses and FastAPI endpoints.
-- **Support Ticket Intelligence** — text classification experiments comparing Logistic Regression, Linear SVM and Naive Bayes.
+**Technical areas**
+- PDF and text document ingestion.
+- Chunking with overlapping context.
+- Retrieval and similarity scoring.
+- FastAPI endpoints for asking questions and managing documents.
 
-These projects demonstrate my interest in retrieval, model evaluation, APIs and practical ML workflows.
+</details>
 
-<a href="https://github.com/sarthakdingar5112?tab=repositories">Browse all repositories ↗</a>
+<details>
+<summary><b>05 — SUPPORT TICKET INTELLIGENCE</b>　·　Python / Scikit-learn</summary>
 
-</td>
-</tr>
-</table>
+<br/>
+
+A text-classification project for predicting support-ticket categories.
+
+**Technical areas**
+- Text preprocessing and TF-IDF features.
+- Comparison of Logistic Regression, Linear SVM and Naive Bayes.
+- Model evaluation using precision, recall and F1-score.
+- FastAPI prediction endpoints.
+
+</details>
+
+<details>
+<summary><b>06 — MORE PROJECTS</b>　·　Browse repositories</summary>
+
+Explore my other software and learning projects, including PayNest and AI Composition System work.
+
+<a href="https://github.com/sarthakdingar5112?tab=repositories">View all repositories ↗</a>
+
+</details>
 
 ---
 
-## 03 / Problem solving
+## Technology
 
 <div align="center">
-
-<a href="https://leetcode.com/u/SarthakCoderX/">
-<img src="https://leetcard.jacoblin.cool/SarthakCoderX?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="88%" alt="Live LeetCode profile and activity"/>
-</a>
-
-**<a href="https://leetcode.com/u/SarthakCoderX/">Open my LeetCode profile ↗</a>**
-
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,spring,fastapi,django,nodejs,postgres,mysql,docker,aws,git,github&perline=8&theme=dark" alt="Programming languages, frameworks and tools"/>
 </div>
 
-Practice areas: Arrays · Strings · Hashing · Two Pointers · Sliding Window · Binary Search · Trees · Graphs · Dynamic Programming
-
-I focus on understanding the approach, writing clean implementations, and analysing time and space complexity.
-
----
-
-## 04 / Technology
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,spring,fastapi,django,nodejs,postgres,mysql,docker,aws,git,github&perline=8&theme=dark" alt="Languages, frameworks and tools"/>
-</div>
-
-| Focus | Stack |
+| Focus | Technologies |
 |---|---|
-| Languages | Python, Java, JavaScript, SQL |
-| Web | React, TypeScript, HTML, CSS |
+| Programming | Python, Java, JavaScript, SQL |
+| Frontend | React, TypeScript, HTML, CSS |
 | Backend | Spring Boot, FastAPI, Django, REST APIs |
 | AI / ML | NumPy, Pandas, Scikit-learn, NLP, Transformers |
 | GenAI | LLM fundamentals, RAG, embeddings, LangChain |
@@ -138,7 +138,7 @@ I focus on understanding the approach, writing clean implementations, and analys
 
 ---
 
-## 05 / Experience & recognition
+## Experience & recognition
 
 - **TestYantra / QSpiders** — Java Full Stack internship · Jan–May 2026
 - **Infosys Springboard Virtual Internship 6.0** — Development of AI Composition System · Aug–Dec 2025
@@ -149,24 +149,14 @@ I focus on understanding the approach, writing clean implementations, and analys
 
 ---
 
-## 06 / Activity
+## Contact
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sarthakdingar5112&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&icon_color=67E8F9" alt="GitHub overview"/>
-<img width="48%" src="https://streak-stats.demolab.com?user=sarthakdingar5112&theme=transparent&hide_border=true&ring=8B5CF6&fire=67E8F9&currStreakLabel=8B5CF6" alt="GitHub contribution streak"/>
+<a href="https://github.com/sarthakdingar5112">GitHub</a>　·　
+<a href="https://www.linkedin.com/in/sarthak-dingar-4100472b4">LinkedIn</a>　·　
+<a href="https://sarthakdingar5112.github.io/Portfolio/">3D Portfolio</a>
 
-</div>
-
----
-
-<div align="center">
-
-<a href="https://github.com/sarthakdingar5112">GITHUB</a> ·
-<a href="https://www.linkedin.com/in/sarthak-dingar-4100472b4">LINKEDIN</a> ·
-<a href="https://sarthakdingar5112.github.io/Portfolio/">PORTFOLIO</a> ·
-<a href="https://leetcode.com/u/SarthakCoderX/">LEETCODE</a>
-
-<sub>Build thoughtfully. Measure honestly. Keep improving.</sub>
+<sub>Build useful things. Understand the details. Keep improving.</sub>
 
 </div>
