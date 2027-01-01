@@ -21,17 +21,48 @@
 
 ## About
 
-I'm **Sarthak Dingar**, an Artificial Intelligence and Data Science engineering student graduating in 2027, based in Pune, India.
+**Artificial Intelligence & Data Science Engineer · 2027 · Pune, India**
 
-I like building useful software and understanding how it works end to end — from data preparation and model evaluation to APIs, interfaces and deployment.
+I work across two connected areas: **Java full-stack development** and **AI-powered applications**. I enjoy turning requirements into working software — designing backend flows, connecting databases, building APIs and interfaces, and evaluating data-driven features.
 
-**Current interests:** applied machine learning · LLM applications · retrieval systems · backend development · full-stack engineering
+My development approach is grounded in object-oriented programming, API design, SQL, debugging and testing. On the AI side, I explore machine learning, document retrieval and LLM application patterns.
+
+<div align="center">
+
+| JAVA & FULL STACK | AI & DATA ENGINEERING | SOFTWARE PRACTICE |
+|:---:|:---:|:---:|
+| OOP · Spring Boot · REST | Python · ML · RAG | SQL · Git · Testing |
+
+</div>
+
+---
+
+## Experience
+
+### Java Full Stack Developer Intern — TestYantra / QSpiders
+**Pune, India · January 2026 – May 2026**
+
+Java full-stack development internship focused on application development across backend, database and web layers.
+
+- **Java & OOP:** classes, interfaces, inheritance, polymorphism, exception handling and collections.
+- **Backend:** Spring Boot application structure, REST API concepts and request/response handling.
+- **Database:** SQL, JDBC connectivity, CRUD operations and relational data handling.
+- **Persistence:** JPA / Hibernate concepts and ORM-based development.
+- **Frontend integration:** connecting UI flows with backend endpoints and handling application data.
+- **Engineering workflow:** debugging, testing, Git version control and layered application architecture.
+
+**What I strengthened:** tracing a request from frontend through controller and service layers to database operations; separating responsibilities; debugging integration issues; and writing maintainable Java code.
+
+### AI Application Development Intern — Infosys Springboard Virtual Internship 6.0
+**August 2025 – December 2025**
+
+Contributed to the **Development of AI Composition System**, working with Django backend debugging and FastAPI feedback features involving sentiment, mood analysis and recommendation logic.
 
 ---
 
 ## Projects
 
-<sub>SELECT A PROJECT TO EXPAND ITS DETAILS</sub>
+<sub>OPEN EACH PROJECT TO EXPLORE THE ENGINEERING DETAILS</sub>
 
 <details>
 <summary><b>01 — RECONAI / AI RECONCILIATION MATCHER</b>　·　Python / Streamlit</summary>
@@ -113,9 +144,17 @@ A text-classification project for predicting support-ticket categories.
 <details>
 <summary><b>06 — MORE PROJECTS</b>　·　Browse repositories</summary>
 
-Explore my other software and learning projects, including PayNest and AI Composition System work.
+A Java banking application project focused on core banking workflows and backend application logic.
 
-<a href="https://github.com/sarthakdingar5112?tab=repositories">View all repositories ↗</a>
+**Engineering focus**
+- Java and object-oriented application design.
+- Organising backend logic around banking operations.
+- Applying database and persistence concepts.
+- Structuring code for clarity and maintainability.
+
+<a href="https://github.com/sarthakdingar5112/paynest">Explore PayNest repository ↗</a>
+
+<a href="https://github.com/sarthakdingar5112?tab=repositories">Browse all repositories ↗</a>
 
 </details>
 
@@ -131,21 +170,19 @@ Explore my other software and learning projects, including PayNest and AI Compos
 |---|---|
 | Programming | Python, Java, JavaScript, SQL |
 | Frontend | React, TypeScript, HTML, CSS |
-| Backend | Spring Boot, FastAPI, Django, REST APIs |
+| Backend | Java, Spring Boot, FastAPI, Django, REST APIs, JDBC, JPA / Hibernate |
 | AI / ML | NumPy, Pandas, Scikit-learn, NLP, Transformers |
 | GenAI | LLM fundamentals, RAG, embeddings, LangChain |
 | Tools | Git, GitHub, Docker, AWS fundamentals |
 
 ---
 
-## Experience & recognition
+## Recognition
 
-- **TestYantra / QSpiders** — Java Full Stack internship · Jan–May 2026
-- **Infosys Springboard Virtual Internship 6.0** — Development of AI Composition System · Aug–Dec 2025
-- **Best Research Paper Award** — Fractal Dimension research
-- **Smart India Hackathon 2025** — First-round POC certificate
-- **NPTEL** — AI Concepts & Techniques
-- **Oracle Cloud Infrastructure** and **AWS** certifications
+- **Best Research Paper Award** — Fractal Dimension research.
+- **Smart India Hackathon 2025** — First-round POC certificate.
+- **NPTEL** — AI Concepts & Techniques.
+- **Oracle Cloud Infrastructure** and **AWS** certifications.
 
 ---
 
