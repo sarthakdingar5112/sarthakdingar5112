@@ -1,23 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Sarthak Dingar — Software Engineering and AI</title>
+<desc id="desc">A dark editorial developer profile banner with a technical grid and abstract connected-node diagram.</desc>
 <defs>
- <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ed"/><stop offset="1" stop-color="#f2eadb"/></linearGradient>
- <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff6b35"/><stop offset="1" stop-color="#e63e24"/></linearGradient>
- <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1d2922" opacity=".12"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111915"/><stop offset="1" stop-color="#26352b"/></linearGradient>
+  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ff86"/><stop offset="1" stop-color="#a9d64d"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8e6d7" stroke-opacity=".07"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<rect width="1200" height="390" rx="24" fill="url(#paper)"/>
-<rect x="720" y="0" width="480" height="390" fill="url(#dots)"/>
-<path d="M830 0H1200V390H960Z" fill="#1d2922"/>
-<path d="M830 0H1200V30H850Z" fill="url(#orange)"/>
-<g transform="translate(885 88)" fill="none" stroke="#d9ff70" stroke-width="2">
- <rect x="0" y="0" width="230" height="190" rx="14" opacity=".7"/>
- <path d="M25 45H205M25 75H170M25 105H195M25 135H130" opacity=".55"/>
- <circle cx="185" cy="150" r="22" fill="#d9ff70" fill-opacity=".15"/>
- <path d="m175 150 8 8 14-18"/>
- <path d="M38 20h8m10 0h8m10 0h8" stroke-linecap="round"/>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+<path d="M0 0H1200V8H0Z" fill="url(#lime)"/>
+<circle cx="965" cy="208" r="122" fill="#c5f36a" opacity=".09" filter="url(#glow)"/>
+<g fill="none" stroke="#d9f77b" stroke-width="2" opacity=".8">
+  <path d="M845 130L970 82L1080 145L1050 270L925 315L820 245Z"/>
+  <path d="M845 130L925 315M970 82L1050 270M1080 145L820 245M845 130L1080 145M925 315L1050 270"/>
 </g>
-<text x="70" y="72" fill="#e34d2e" font-family="monospace" font-size="16" font-weight="700" letter-spacing="4">DEVELOPER / AI &amp; SOFTWARE</text>
-<text x="66" y="165" fill="#17221c" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="700" letter-spacing="-3">Sarthak Dingar</text>
-<text x="72" y="215" fill="#3d4a40" font-family="Arial,Helvetica,sans-serif" font-size="22">Java Full Stack  ·  AI Engineering  ·  Python</text>
-<path d="M72 265H630" stroke="url(#orange)" stroke-width="5"/>
-<text x="72" y="312" fill="#536057" font-family="monospace" font-size="15" letter-spacing="2">BUILDING SOFTWARE WITH PURPOSE &amp; PRECISION</text>
+<g fill="#d9f77b">
+  <circle cx="845" cy="130" r="7"/><circle cx="970" cy="82" r="7"/><circle cx="1080" cy="145" r="7"/>
+  <circle cx="1050" cy="270" r="7"/><circle cx="925" cy="315" r="7"/><circle cx="820" cy="245" r="7"/>
+</g>
+<g font-family="monospace" font-size="13" letter-spacing="2" fill="#c4d0c5">
+  <text x="72" y="76">ENGINEERING PORTFOLIO</text>
+  <text x="72" y="354">PUNE, INDIA</text>
+  <text x="250" y="354">B.E. AI &amp; DATA SCIENCE / 2027</text>
+  <text x="845" y="374" fill="#d9f77b">SYSTEMS · MODELS · SOFTWARE</text>
+</g>
+<text x="68" y="174" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="700" letter-spacing="-3" fill="#f4f3eb">Sarthak Dingar</text>
+<text x="72" y="226" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#d9f77b">Java Full Stack Developer  /  AI Engineer</text>
+<text x="72" y="274" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#c4d0c5">Building backend systems and practical AI applications.</text>
+<path d="M72 304H690" stroke="#d9f77b" stroke-width="2" opacity=".75"/>
 </svg>
